@@ -5,5 +5,4 @@ python-docx
 pandas
 plotly
 numpy
-textstat
 openpyxl
